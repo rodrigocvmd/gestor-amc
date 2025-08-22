@@ -1,0 +1,42 @@
+{
+  "pagamentos": [
+    {
+      "id": "1",
+      "loja": "Conjunto",
+      "descricao": "Aluguel",
+      "valor": 5000,
+      "dataVencimento": "2025-09-10T00:00:00.000Z",
+      "pago": false
+    },
+    {
+      "id": "2",
+      "loja": "Terraço",
+      "descricao": "Energia",
+      "valor": 1500,
+      "dataVencimento": "2025-09-15T00:00:00.000Z",
+      "pago": true
+    }
+  ],
+  "insumos": [
+    {
+      "id": "1",
+      "loja": "Noroeste",
+      "nome": "Café em grãos (5kg)",
+      "urgencia": "Urgente",
+      "entregue": true
+    },
+    {
+      "id": "2",
+      "loja": "Lago",
+      "nome": "Copos descartáveis (1000 un)",
+      "urgencia": "Não urgente",
+      "entregue": true
+    },
+    {
+      "id": "3",
+      "loja": "Conjunto",
+      "nome": "Açúcar (10kg)",
+      "entregue": false
+    }
+  ]
+}
